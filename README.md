@@ -43,11 +43,8 @@ The project brings multiple governance activities into one structured reporting 
 
 ## 🖥️ Dashboard Preview
 
-> Add your actual Excel dashboard screenshot below.
-
-\<p align="center">   \<img src="screenshots/dashboard.png" alt="Governance MIS Executive Dashboard" width="100%" /> \</p>
-
-\<p align="center">   \<i>Executive dashboard showcasing operational KPIs, SLA monitoring, risk visibility and action tracking.\</i> \</p>
+<img width="1502" height="810" alt="dashboard" src="https://github.com/user-attachments/assets/4e90dfb3-5b79-4ba5-a5a8-5dd2b68bfc3c" />
+<p align="center">   <i>Executive dashboard showcasing operational KPIs, SLA monitoring, risk visibility and action tracking.</i> </p>
 
 ---
 
@@ -176,8 +173,8 @@ governance-mis-operational-control-toolkit/
 
 ---
 
-\<p align="center">   \<b>Built to demonstrate structured reporting, operational accountability and governance visibility.\</b> \</p>
+<b>Built to demonstrate structured reporting, operational accountability and governance visibility. </b> 
 
-\<p align="center">   ⭐ If you find this project useful, consider giving the repository a star! \</p>
+<i>⭐ If you find this project useful, consider giving the repository a star! </i>
 
 **Developed by Abinaya N**
